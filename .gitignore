@@ -1,0 +1,8 @@
+node_modules/
+.env
+# runtime data written by the bot (market scans, paper trades, orders, holdings)
+*.json
+!package.json
+!package-lock.json
+*.txt
+tempCodeRunnerFile.js
